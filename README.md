@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I'm a Data Science sophomore with a Math minor at Truman State University, GPA **3.73**. I work on data analytics, statistical modeling and machine learning, and I'm looking for Data Analyst, Data Engineer and Data Scientist internships.
+I'm a Data Science sophomore with a Math minor at Truman State University, GPA **3.79**. I work on data analytics, statistical modeling and machine learning, and I'm looking for Data Analyst, Data Engineer and Data Scientist internships.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dung-le430/"><img src="https://img.shields.io/badge/LinkedIn-dung--le430-A14B2A?style=flat&labelColor=1F1B17" alt="LinkedIn: dung-le430"></a>
