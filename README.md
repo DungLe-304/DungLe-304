@@ -41,13 +41,15 @@ I'm a Data Science sophomore with a Math minor at Truman State University, GPA *
 
 ### Toolkit
 
-<p><img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,java,js,git,github,vercel&theme=dark" alt="Python, R, MySQL, PostgreSQL, Java, JavaScript, Git, GitHub, Vercel"></p>
+<p><img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,java,js,docker,azure,git,github,vercel&theme=dark" alt="Python, R, MySQL, PostgreSQL, Java, JavaScript, Docker, Azure, Git, GitHub, Vercel"></p>
 
 <p>
   <img src="https://img.shields.io/badge/pandas-3E352D?style=flat" alt="pandas">
   <img src="https://img.shields.io/badge/NumPy-3E352D?style=flat" alt="NumPy">
   <img src="https://img.shields.io/badge/scikit--learn-3E352D?style=flat" alt="scikit-learn">
   <img src="https://img.shields.io/badge/statsmodels-3E352D?style=flat" alt="statsmodels">
+  <img src="https://img.shields.io/badge/dbt-3E352D?style=flat" alt="dbt">
+  <img src="https://img.shields.io/badge/Airflow-3E352D?style=flat" alt="Airflow">
   <img src="https://img.shields.io/badge/Jupyter-3E352D?style=flat" alt="Jupyter">
   <img src="https://img.shields.io/badge/Chart.js-3E352D?style=flat" alt="Chart.js">
 </p>
