@@ -47,6 +47,7 @@ I'm a Data Science sophomore with a Math minor at Truman State University, GPA *
   <img src="https://img.shields.io/badge/pandas-3E352D?style=flat" alt="pandas">
   <img src="https://img.shields.io/badge/NumPy-3E352D?style=flat" alt="NumPy">
   <img src="https://img.shields.io/badge/scikit--learn-3E352D?style=flat" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/LightGBM-3E352D?style=flat" alt="LightGBM">
   <img src="https://img.shields.io/badge/statsmodels-3E352D?style=flat" alt="statsmodels">
   <img src="https://img.shields.io/badge/dbt-3E352D?style=flat" alt="dbt">
   <img src="https://img.shields.io/badge/Airflow-3E352D?style=flat" alt="Airflow">
