@@ -27,7 +27,7 @@ I'm a Data Science sophomore with a Math minor at Truman State University, GPA *
 
 | Role | Where | What I did |
 |:--|:--|:--|
-| Data Analyst Intern, AI/Callbot team | VinSmart Future (Vingroup), Ho Chi Minh City, May 2026 – August 2026 | Benchmarked two ASR models (Gipformer and Gemini) by WER on **200+** labeled call recordings and shipped an HTML dashboard. Traced Gemini's foreign-language output to its online vs. offline running mode; audio noise was not the cause. Built a binary classifier that labels audio/transcript pairs as usable or unusable for ASR training. |
+| Data Analyst Intern, AI/Callbot team | VinSmart Future (Vingroup), Ho Chi Minh City, May 2026 – August 2026 | Benchmarked two ASR models (Gipformer and Gemini) by WER on **200+** labeled call recordings and shipped an HTML dashboard. Traced Gemini's foreign-language output to its online vs. offline running mode; audio noise was not the cause. Built a binary classifier that labels audio/transcript pairs as usable or unusable for ASR training. Worked with Azure Blob Storage in the team's data workflows. |
 | Vice President | American Statistical Association, Truman State chapter | Run hands-on workshops on data cleaning (R tidyverse, Python pandas) and statistical modeling. |
 | Grader / Teaching Assistant, CS 180 (Java I) | Truman State | Grade Java assignments and answer questions in lab hours. |
 | Mathematics Tutor | Truman State | Tutor 40+ students in Precalculus through Calculus II. |
