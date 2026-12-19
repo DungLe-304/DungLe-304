@@ -17,6 +17,7 @@ I'm a Data Science sophomore with a Math minor at Truman State University, GPA *
 
 | Project | What it does | Stack |
 |:--|:--|:--|
+| [Sepsis Early-Warning Models Across Two Hospitals](https://github.com/DungLe-304/sepsis-external-validation) | Models that predict sepsis hourly for 40,336 ICU patients, tested on how well each transfers to the other hospital. AUROC was 0.08–0.10 lower than a locally trained model; training on both hospitals' data recovered about 92% of the gap. [Project summary](https://dungle-304.github.io/sepsis-external-validation/) | Python, LightGBM, scikit-learn |
 | [RoofWatt](https://github.com/DungLe-304/roofwatt) | AI agent that ranks 171 Houston office rooftops by solar payback and drafts a pitch to the top owner. Built in 36 hours with Khoa Nguyen at HackPrinceton Fall 2026. [Live demo](https://roofwatt.streamlit.app) | Python, LangChain deepagents, Gemini/Ollama, Streamlit, pydeck, NREL PVWatts |
 | [Supermarket Sales Analytics Dashboard](https://github.com/DungLe-304/walmart-sales-analytics) | Tested dbt pipeline, run by Airflow in Docker, that feeds an interactive Chart.js dashboard on 1,000 transactions. Extends a public SQL tutorial. Live on [GitHub Pages](https://dungle-304.github.io/walmart-sales-analytics/walmart_dashboard.html). | dbt, Airflow, Docker, PostgreSQL, JavaScript, Chart.js |
 | [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis) | OLS regression and ANCOVA with interaction terms on 47 universities. | Python, pandas, statsmodels, SQL |
