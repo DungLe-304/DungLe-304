@@ -37,16 +37,16 @@ Does a model that predicts sepsis at one hospital still work at another? I teste
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| [Supermarket Sales Analytics Dashboard](https://github.com/DungLe-304/walmart-sales-analytics) | Tested data pipeline that feeds a [live dashboard](https://dungle-304.github.io/walmart-sales-analytics/walmart_dashboard.html). Extends a public SQL tutorial. | dbt, Airflow, Docker, PostgreSQL |
+| [Supermarket Sales Analytics Dashboard](https://github.com/DungLe-304/supermarket-sales-analytics) | Tested data pipeline that feeds a [live dashboard](https://dungle-304.github.io/supermarket-sales-analytics/walmart_dashboard.html). Extends a public SQL tutorial. | dbt, Airflow, Docker, PostgreSQL |
 | [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis) | Regression with an interaction term on 47 universities. | Python, statsmodels, SQL |
 | [RoofWatt](https://github.com/DungLe-304/roofwatt) | AI agent that ranks 171 Houston office rooftops by solar payback. Built in 36 hours with Khoa Nguyen at HackPrinceton Fall 2026. [Live demo](https://roofwatt.streamlit.app) | Python, LangChain, Streamlit |
 
 ### Experience
 
 - **Data Analyst Intern, AI/Callbot team, VinSmart Future (Vingroup)**, May 2026 – August 2026
-  - Benchmarked two speech-recognition models on **200+** labeled calls and traced Gemini's foreign-language output to its running mode, not audio noise.
-  - Built a classifier that labels audio/transcript pairs as usable or unusable for training.
-  - Worked with Azure Blob Storage in the team's data workflows.
+  - Traced Gemini's wrong-language transcripts mainly to running mode (100% of calls online vs. 52% offline) by transcribing 46 calls by hand and labeling each for noise.
+  - Found that Gipformer's word error rate was about half of Gemini's (0.32 vs. 0.65) by scoring both on 35 clean calls.
+  - Measured a higher average word error rate for customers than for agents (4.1% vs. 1.8%) across 27 calls by building a Pyannote pipeline that separates and scores each speaker.
 - **Vice President, American Statistical Association, Truman State chapter:** run workshops on data cleaning (R, Python) and statistical modeling.
 - **Teaching at Truman State:** Java I grader, and math tutor for 40+ students from Precalculus through Calculus II.
 - **Chair of Finance, Community of College Entrepreneurs (CCE):** keep the budget and prepare funding requests.
