@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I'm a Data Science student with a Math minor at Truman State University (GPA **3.79**). I want to use statistics and machine learning on health data, and I'm looking for a **Summer 2027 research position**. I'm also open to healthcare data analyst internships.
+I'm a Data Science student with a Math minor at Truman State University (GPA **3.79**). I want to use statistics and machine learning on health data, and I'm looking for a **Summer 2027 research position**. I'm also open to data analyst, data science and data engineering internships.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dung-le430/"><img src="https://img.shields.io/badge/LinkedIn-dung--le430-A14B2A?style=flat&labelColor=1F1B17" alt="LinkedIn: dung-le430"></a>
@@ -37,9 +37,10 @@ Does a model that predicts sepsis at one hospital still work at another? I teste
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| [Supermarket Sales Analytics Dashboard](https://github.com/DungLe-304/supermarket-sales-analytics) | Tested data pipeline that feeds a [live dashboard](https://dungle-304.github.io/supermarket-sales-analytics/walmart_dashboard.html). Extends a public SQL tutorial. | dbt, Airflow, Docker, PostgreSQL |
-| [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis) | Regression with an interaction term on 47 universities. | Python, statsmodels, SQL |
 | [RoofWatt](https://github.com/DungLe-304/roofwatt) | AI agent that screens 185 Houston office buildings and ranks the 171 large enough for solar by payback. Built in 36 hours with Khoa Nguyen at HackPrinceton Fall 2026. [Live demo](https://roofwatt.streamlit.app) | Python, LangChain, Streamlit |
+| [Agent Handoff](https://github.com/DungLe-304/multi-agent-setup) | Open-source toolkit that keeps Claude Code, OpenAI Codex and Google Antigravity working from the same project history through a shared handoff log. v1.1.1, with CI and 68 tests. | Bash, Git, GitHub Actions |
+| [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis) | Found graduation rates 18.5 points lower at public than at private colleges with the same SAT (95% CI 10.3–26.8), using OLS on 47 U.S. colleges. | Python, statsmodels, SQL |
+| [Supermarket Sales Analytics Dashboard](https://github.com/DungLe-304/supermarket-sales-analytics) | Tested data pipeline that feeds a [live dashboard](https://dungle-304.github.io/supermarket-sales-analytics/walmart_dashboard.html). Extends a public SQL tutorial. | dbt, Airflow, Docker, PostgreSQL |
 
 ### Experience
 
@@ -61,7 +62,7 @@ Does a model that predicts sepsis at one hospital still work at another? I teste
 
 **Methods:** external validation, calibration, bootstrap confidence intervals, SHAP, missing data, regression, hypothesis testing
 
-<p><img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,java,js,docker,azure,git,github,vercel&theme=dark" alt="Python, R, MySQL, PostgreSQL, Java, JavaScript, Docker, Azure, Git, GitHub, Vercel"></p>
+<p><img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,java,js,docker,git,github,vercel&theme=dark" alt="Python, R, MySQL, PostgreSQL, Java, JavaScript, Docker, Git, GitHub, Vercel"></p>
 
 <p>
   <img src="https://img.shields.io/badge/pandas-3E352D?style=flat" alt="pandas">
