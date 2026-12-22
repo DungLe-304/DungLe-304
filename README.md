@@ -39,7 +39,7 @@ Does a model that predicts sepsis at one hospital still work at another? I teste
 |:--|:--|:--|
 | [Supermarket Sales Analytics Dashboard](https://github.com/DungLe-304/supermarket-sales-analytics) | Tested data pipeline that feeds a [live dashboard](https://dungle-304.github.io/supermarket-sales-analytics/walmart_dashboard.html). Extends a public SQL tutorial. | dbt, Airflow, Docker, PostgreSQL |
 | [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis) | Regression with an interaction term on 47 universities. | Python, statsmodels, SQL |
-| [RoofWatt](https://github.com/DungLe-304/roofwatt) | AI agent that ranks 171 Houston office rooftops by solar payback. Built in 36 hours with Khoa Nguyen at HackPrinceton Fall 2026. [Live demo](https://roofwatt.streamlit.app) | Python, LangChain, Streamlit |
+| [RoofWatt](https://github.com/DungLe-304/roofwatt) | AI agent that screens 185 Houston office buildings and ranks the 171 large enough for solar by payback. Built in 36 hours with Khoa Nguyen at HackPrinceton Fall 2026. [Live demo](https://roofwatt.streamlit.app) | Python, LangChain, Streamlit |
 
 ### Experience
 
