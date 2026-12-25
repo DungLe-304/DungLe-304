@@ -38,7 +38,7 @@ Does a model that predicts sepsis at one hospital still work at another? I teste
 | Project | What it does | Stack |
 |:--|:--|:--|
 | [RoofWatt](https://github.com/DungLe-304/roofwatt) | AI agent that screens 185 Houston office buildings and ranks the 171 large enough for solar by payback. Built in 36 hours with Khoa Nguyen at HackPrinceton Fall 2026. [Live demo](https://roofwatt.streamlit.app) | Python, LangChain, Streamlit |
-| [Coding Agent Teamwork](https://github.com/DungLe-304/coding-agent-teamwork) | Open-source toolkit that lets Claude Code, OpenAI Codex and Google Antigravity hand off sessions, work in parallel and use helper agents on the same repo. 120+ tests run by CI on Linux, macOS and Windows. | Bash, Git, GitHub Actions |
+| [Coding Agent Teamwork](https://github.com/DungLe-304/coding-agent-teamwork) | Open-source toolkit that lets Claude Code, OpenAI Codex and Google Antigravity hand off sessions, work in parallel, use helper agents and review each other's work in one repo. 150+ tests run by CI on Linux, macOS and Windows. | Bash, Git, GitHub Actions |
 | [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis) | Found graduation rates 18.5 points lower at public than at private colleges with the same SAT (95% CI 10.3–26.8), using OLS on 47 U.S. colleges. | Python, statsmodels, SQL |
 | [Supermarket Sales Analytics Dashboard](https://github.com/DungLe-304/supermarket-sales-analytics) | Tested data pipeline that feeds a [live dashboard](https://dungle-304.github.io/supermarket-sales-analytics/walmart_dashboard.html). Extends a public SQL tutorial. | dbt, Airflow, Docker, PostgreSQL |
 
