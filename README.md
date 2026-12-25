@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><img src="assets/desk-light.svg" alt="Illustration of Tony at a desk with headphones on, under a glowing round light like an arc reactor. The monitor shows a sepsis risk chart and a scatter plot. On the left are a window with a brick campus hall and solar panels, a laptop with a sales chart, and an apple with a bite taken out. On the right are shelves with books, a trophy and an old computer that says hello, and three small robots passing a note." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><img src="assets/desk-light.svg" alt="Illustration of Tony at a desk with headphones on, under a glowing round light like an arc reactor, between blueprints of a neural network and a convolutional network. The monitor shows a rising line chart and a scatter plot, with a glowing assistant orb beside it. On the left are a window with a brick campus hall and solar panels, a laptop with a sales chart, and a robot arm holding a bitten apple. On the right are shelves with books, a trophy and an old computer that says hello, and three small robots passing a note." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -21,9 +21,11 @@ I'm a Data Science junior with a Math minor at Truman State University (GPA 3.79
 
 ## What's in the picture
 
-Most of it comes from my projects. The monitor shows the sepsis models next to the SAT analysis, the laptop shows the supermarket dashboard, the solar roof outside is RoofWatt, and the robots passing a note are Coding Agent Teamwork. The headphones are for the 46 calls I transcribed by hand during my internship.
+Most of it comes from my projects. The monitor shows the sepsis models on the left and the SAT analysis on the right, the laptop shows the supermarket dashboard, the solar roof outside is RoofWatt, and the three robots passing a note are Coding Agent Teamwork. The headphones are for the 46 calls I transcribed by hand during my internship.
 
-The arc reactor and the robot in red and gold are for my favorite Tony, Iron Man's Tony Stark. The apple and the old computer that says hello are there because I'm an Apple fan.
+The blueprints on the wall are a neural network and a convolutional network (CNN), part of the deep learning I'm studying now.
+
+The arc reactor, the robot in red and gold, and the glowing orb are for my favorite Tony, Iron Man's Tony Stark, and his assistant Jarvis. The apple and the old computer that says hello are there because I'm an Apple fan.
 
 <table>
   <tr>
