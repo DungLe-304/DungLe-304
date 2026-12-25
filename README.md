@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><img src="assets/desk-light.svg" alt="Illustration of Tony at a desk with headphones on, by a window that looks out on a brick campus hall and rooftops with solar panels. On the desk are a sepsis risk chart, a sales chart and three small robots passing a note. A scatter plot hangs on the wall." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><img src="assets/desk-light.svg" alt="Illustration of Tony at a desk with headphones on, under a glowing round light like an arc reactor. The monitor shows a sepsis risk chart and a scatter plot. On the left are a window with a brick campus hall and solar panels, a laptop with a sales chart, and an apple with a bite taken out. On the right are shelves with books, a trophy and an old computer that says hello, and three small robots passing a note." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -21,7 +21,9 @@ I'm a Data Science junior with a Math minor at Truman State University (GPA 3.79
 
 ## What's in the picture
 
-Most of it comes from my projects. The monitor shows the sepsis models, the solar roofs outside are RoofWatt, the robots passing a note are Coding Agent Teamwork, and the clipboard is the supermarket dashboard. The headphones are for the 46 calls I transcribed by hand during my internship.
+Most of it comes from my projects. The monitor shows the sepsis models next to the SAT analysis, the laptop shows the supermarket dashboard, the solar roof outside is RoofWatt, and the robots passing a note are Coding Agent Teamwork. The headphones are for the 46 calls I transcribed by hand during my internship.
+
+The arc reactor and the robot in red and gold are for my favorite Tony, Iron Man's Tony Stark. The apple and the old computer that says hello are there because I'm an Apple fan.
 
 <table>
   <tr>
@@ -66,9 +68,9 @@ Most of it comes from my projects. The monitor shows the sepsis models, the sola
   </tr>
 </table>
 
-The poster on the wall is my [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis). At the same SAT score, graduation rates were 18.5 points lower at public than at private colleges (95% CI 10.3–26.8, 47 U.S. colleges).
+The scatter plot on the monitor is my [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis). At the same SAT score, graduation rates were 18.5 points lower at public than at private colleges (95% CI 10.3–26.8, 47 U.S. colleges).
 
-The trophy is 3rd place in the Business Category at TruHacks x Boeing 2026, for [SyncShift](https://github.com/DungLe-304/TruHacks2026-Business). I was also a finalist at Bulldog BITE 2026.
+The trophy on the shelf is 3rd place in the Business Category at TruHacks x Boeing 2026, for [SyncShift](https://github.com/DungLe-304/TruHacks2026-Business). I was also a finalist at Bulldog BITE 2026.
 
 ## Experience
 
