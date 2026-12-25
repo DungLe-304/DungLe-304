@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><img src="assets/desk-light.svg" alt="Illustration of Tony at a desk with headphones on, under a glowing round light like an arc reactor, between blueprints of a neural network and a convolutional network. The monitor shows a rising line chart and a scatter plot, with a glowing assistant orb beside it. On the left are a window with a brick campus hall and solar panels, a laptop with a sales chart, and a robot arm holding a bitten apple. On the right are shelves with books, a trophy and an old computer that says hello, and three small robots passing a note." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><img src="assets/desk-light.svg" alt="Illustration of Tony at a desk with headphones on, under a glowing round light like an arc reactor, between blueprints of a neural network and a convolutional network. The monitor shows a rising line chart and a scatter plot, with a keyboard and mouse in front and a glowing assistant orb beside it. On the left are a window with a brick campus hall and solar panels, a robot arm holding a glowing computer chip, and a laptop with a sales chart. On the right are shelves with books, a trophy and an old computer that says hello, and three small robots passing a note." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ Most of it comes from my projects. The monitor shows the sepsis models on the le
 
 The blueprints on the wall are a neural network and a convolutional network (CNN), part of the deep learning I'm studying now.
 
-The arc reactor, the robot in red and gold, and the glowing orb are for my favorite Tony, Iron Man's Tony Stark, and his assistant Jarvis. The apple and the old computer that says hello are there because I'm an Apple fan.
+The arc reactor, the robot in red and gold, and the glowing orb are for my favorite Tony, Iron Man's Tony Stark, and his assistant Jarvis. The robot arm holding a chip is a nod to the helper robot in Stark's workshop, and the old computer that says hello is there because I'm an Apple fan.
 
 <table>
   <tr>
