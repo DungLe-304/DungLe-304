@@ -15,13 +15,13 @@
 
 ## Hi, I'm Tony
 
-I'm a Data Science junior with a Math minor at Truman State University (GPA 3.79). Last summer I was a Data Analyst Intern at VinSmart Future (Vingroup). I like finding out whether a result still holds on new data, and health data interests me most.
+I'm a Data Science junior with a Math minor at Truman State University (GPA 3.79). In summer 2026 I was a Data Analyst Intern at VinSmart Future (Vingroup). I like finding out whether a result still holds on new data, and health data interests me most.
 
 **Looking for Summer 2027:** research positions, and data analyst, data science or data engineering internships.
 
 ## What's in the picture
 
-Most of it comes from my projects. The monitor shows the sepsis models, the solar roofs outside are RoofWatt, the robots passing a note are Coding Agent Teamwork, and the clipboard is the supermarket dashboard. The headphones are for the 46 calls I transcribed by hand last summer.
+Most of it comes from my projects. The monitor shows the sepsis models, the solar roofs outside are RoofWatt, the robots passing a note are Coding Agent Teamwork, and the clipboard is the supermarket dashboard. The headphones are for the 46 calls I transcribed by hand during my internship.
 
 <table>
   <tr>
@@ -77,13 +77,13 @@ The trophy is 3rd place in the Business Category at TruHacks x Boeing 2026, for 
     <td colspan="4"><b>Data and AI</b></td>
   </tr>
   <tr>
-    <td>May – Aug 2026</td>
+    <td>May&nbsp;–&nbsp;Aug&nbsp;2026</td>
     <td><b>VinSmart Future (Vingroup)</b></td>
     <td>Data Analyst Intern, AI/Callbot team</td>
     <td>Scored two speech-to-text models on 35 clean calls. Gipformer's word error rate was about half of Gemini's (0.32 vs. 0.65).</td>
   </tr>
   <tr>
-    <td>May – Aug 2026</td>
+    <td>May&nbsp;–&nbsp;Aug&nbsp;2026</td>
     <td><b>CodePath x Anthropic</b></td>
     <td>AI Engineering Fellow, part-time</td>
     <td>10-week program on building with LLMs in open-source repositories.</td>
@@ -92,25 +92,25 @@ The trophy is 3rd place in the Business Category at TruHacks x Boeing 2026, for 
     <td colspan="4"><b>On campus, Truman State University</b></td>
   </tr>
   <tr>
-    <td>Aug 2026 –</td>
+    <td>Aug&nbsp;2026&nbsp;–</td>
     <td><b>CS 180 (Java I)</b></td>
     <td>Grader and teaching assistant</td>
     <td>Grade assignments and support students in weekly labs.</td>
   </tr>
   <tr>
-    <td>Sep 2025 –</td>
+    <td>Sep&nbsp;2025&nbsp;–</td>
     <td><b>Math tutoring</b></td>
     <td>Tutor</td>
     <td>40+ students, from Precalculus through Calculus II.</td>
   </tr>
   <tr>
-    <td>May 2026 –</td>
+    <td>May&nbsp;2026&nbsp;–</td>
     <td><b>American Statistical Association</b></td>
     <td>Vice President, student chapter</td>
     <td>Workshops on data cleaning in R and Python, and on statistical modeling.</td>
   </tr>
   <tr>
-    <td>Nov 2026 –</td>
+    <td>Nov&nbsp;2026&nbsp;–</td>
     <td><b>Community of College Entrepreneurs</b></td>
     <td>Chair of Finance</td>
     <td>Budget, event income and funding requests.</td>
