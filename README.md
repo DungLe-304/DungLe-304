@@ -1,17 +1,27 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Tony Le, Data Science, Truman State University. Scatter plot of graduation rate by SAT score for 47 U.S. colleges, with fitted lines for private and public colleges." width="100%">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><img src="assets/desk-light.svg" alt="Illustration of Tony at a desk with headphones on, by a window that looks out on a brick campus hall and rooftops with solar panels. On the desk are a sepsis risk chart, a sales chart and three small robots passing a note. A scatter plot hangs on the wall." width="100%"></picture>
 </p>
 
-I'm a Data Science junior with a Math minor at Truman State University (GPA 3.79) and a former Data Analyst Intern at VinSmart Future (Vingroup). I use statistics and machine learning to answer questions with data, and health data interests me most.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg"><img src="assets/tagline-light.svg" alt="It works on my data. Let me check it on yours." width="80%"></picture>
+</p>
+
+<p align="center">
+  <a href="https://dungleportfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" alt="Portfolio" height="36"></picture></a>
+  <a href="https://dungleportfolio.vercel.app/documents/DungLe_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><img src="assets/button-resume-light.svg" alt="Resume" height="36"></picture></a>
+  <a href="https://www.linkedin.com/in/dung-le430/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn" height="36"></picture></a>
+  <a href="mailto:lechidung204@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" alt="Email" height="36"></picture></a>
+</p>
+
+## Hi, I'm Tony
+
+I'm a Data Science junior with a Math minor at Truman State University (GPA 3.79). Last summer I was a Data Analyst Intern at VinSmart Future (Vingroup). I like finding out whether a result still holds on new data, and health data interests me most.
 
 **Looking for Summer 2027:** research positions, and data analyst, data science or data engineering internships.
 
-**[Portfolio](https://dungleportfolio.vercel.app/)** · **[Resume](https://dungleportfolio.vercel.app/documents/DungLe_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/dung-le430/)** · **[Email](mailto:lechidung204@gmail.com)**
+## What's in the picture
 
-### Projects
+Most of it comes from my projects. The monitor shows the sepsis models, the solar roofs outside are RoofWatt, the robots passing a note are Coding Agent Teamwork, and the clipboard is the supermarket dashboard. The headphones are for the 46 calls I transcribed by hand last summer.
 
 <table>
   <tr>
@@ -56,19 +66,110 @@ I'm a Data Science junior with a Math minor at Truman State University (GPA 3.79
   </tr>
 </table>
 
-The chart at the top comes from my [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis): at the same SAT score, graduation rates were 18.5 points lower at public than at private colleges (95% CI 10.3–26.8, 47 U.S. colleges).
+The poster on the wall is my [SAT & Graduation Rate Analysis](https://github.com/DungLe-304/graduation-rates-sat-analysis). At the same SAT score, graduation rates were 18.5 points lower at public than at private colleges (95% CI 10.3–26.8, 47 U.S. colleges).
 
-### Experience
+The trophy is 3rd place in the Business Category at TruHacks x Boeing 2026, for [SyncShift](https://github.com/DungLe-304/TruHacks2026-Business). I was also a finalist at Bulldog BITE 2026.
 
-- **Data Analyst Intern, AI/Callbot team**, VinSmart Future (Vingroup), May – August 2026. Found that Gipformer's word error rate was about half of Gemini's (0.32 vs. 0.65) by scoring both on 35 clean calls.
-- **Java I grader and math tutor**, Truman State University. Tutored 40+ students from Precalculus through Calculus II.
-- **Vice President**, American Statistical Association, Truman State chapter. Run workshops on data cleaning and statistical modeling.
-- **Awards:** 3rd Place, Business Category, TruHacks x Boeing 2026 ([SyncShift](https://github.com/DungLe-304/TruHacks2026-Business)); Finalist, Bulldog BITE 2026.
+## Experience
 
-More detail on each role and project is in my [portfolio](https://dungleportfolio.vercel.app/).
+<table>
+  <tr>
+    <td colspan="4"><b>Data and AI</b></td>
+  </tr>
+  <tr>
+    <td>May – Aug 2026</td>
+    <td><b>VinSmart Future (Vingroup)</b></td>
+    <td>Data Analyst Intern, AI/Callbot team</td>
+    <td>Scored two speech-to-text models on 35 clean calls. Gipformer's word error rate was about half of Gemini's (0.32 vs. 0.65).</td>
+  </tr>
+  <tr>
+    <td>May – Aug 2026</td>
+    <td><b>CodePath x Anthropic</b></td>
+    <td>AI Engineering Fellow, part-time</td>
+    <td>10-week program on building with LLMs in open-source repositories.</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>On campus, Truman State University</b></td>
+  </tr>
+  <tr>
+    <td>Aug 2026 –</td>
+    <td><b>CS 180 (Java I)</b></td>
+    <td>Grader and teaching assistant</td>
+    <td>Grade assignments and support students in weekly labs.</td>
+  </tr>
+  <tr>
+    <td>Sep 2025 –</td>
+    <td><b>Math tutoring</b></td>
+    <td>Tutor</td>
+    <td>40+ students, from Precalculus through Calculus II.</td>
+  </tr>
+  <tr>
+    <td>May 2026 –</td>
+    <td><b>American Statistical Association</b></td>
+    <td>Vice President, student chapter</td>
+    <td>Workshops on data cleaning in R and Python, and on statistical modeling.</td>
+  </tr>
+  <tr>
+    <td>Nov 2026 –</td>
+    <td><b>Community of College Entrepreneurs</b></td>
+    <td>Chair of Finance</td>
+    <td>Budget, event income and funding requests.</td>
+  </tr>
+</table>
 
-### Tools
+## Toolbox
 
-**Analysis:** Python (pandas, NumPy, scikit-learn, LightGBM, SHAP, statsmodels), R, SQL, Jupyter<br>
-**Data engineering:** PostgreSQL, MySQL, dbt, Airflow, Docker<br>
-**Other:** Java, JavaScript (Chart.js), Git, GitHub Actions
+<table>
+  <tr>
+    <td><b>Analysis and statistics</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-8A4329?style=flat-square&logo=python&logoColor=F3ECE2" alt="Python">
+      <img src="https://img.shields.io/badge/R-8A4329?style=flat-square&logo=r&logoColor=F3ECE2" alt="R">
+      <img src="https://img.shields.io/badge/SQL-8A4329?style=flat-square" alt="SQL">
+      <img src="https://img.shields.io/badge/pandas-8A4329?style=flat-square&logo=pandas&logoColor=F3ECE2" alt="pandas">
+      <img src="https://img.shields.io/badge/NumPy-8A4329?style=flat-square&logo=numpy&logoColor=F3ECE2" alt="NumPy">
+      <img src="https://img.shields.io/badge/statsmodels-8A4329?style=flat-square" alt="statsmodels">
+      <img src="https://img.shields.io/badge/Jupyter-8A4329?style=flat-square&logo=jupyter&logoColor=F3ECE2" alt="Jupyter">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Machine learning</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/scikit--learn-3F6472?style=flat-square&logo=scikitlearn&logoColor=F3ECE2" alt="scikit-learn">
+      <img src="https://img.shields.io/badge/LightGBM-3F6472?style=flat-square" alt="LightGBM">
+      <img src="https://img.shields.io/badge/SHAP-3F6472?style=flat-square" alt="SHAP">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data engineering</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-5B6B4E?style=flat-square&logo=postgresql&logoColor=F3ECE2" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/MySQL-5B6B4E?style=flat-square&logo=mysql&logoColor=F3ECE2" alt="MySQL">
+      <img src="https://img.shields.io/badge/dbt-5B6B4E?style=flat-square&logo=dbt&logoColor=F3ECE2" alt="dbt">
+      <img src="https://img.shields.io/badge/Airflow-5B6B4E?style=flat-square&logo=apacheairflow&logoColor=F3ECE2" alt="Airflow">
+      <img src="https://img.shields.io/badge/Docker-5B6B4E?style=flat-square&logo=docker&logoColor=F3ECE2" alt="Docker">
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangChain-6B4F69?style=flat-square&logo=langchain&logoColor=F3ECE2" alt="LangChain">
+      <img src="https://img.shields.io/badge/Claude_Code-6B4F69?style=flat-square&logo=claude&logoColor=F3ECE2" alt="Claude Code">
+      <img src="https://img.shields.io/badge/OpenAI_Codex-6B4F69?style=flat-square" alt="OpenAI Codex">
+      <img src="https://img.shields.io/badge/Google_Antigravity-6B4F69?style=flat-square" alt="Google Antigravity">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Apps and automation</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Streamlit-8A4329?style=flat-square&logo=streamlit&logoColor=F3ECE2" alt="Streamlit">
+      <img src="https://img.shields.io/badge/JavaScript-8A4329?style=flat-square&logo=javascript&logoColor=F3ECE2" alt="JavaScript">
+      <img src="https://img.shields.io/badge/Chart.js-8A4329?style=flat-square&logo=chartdotjs&logoColor=F3ECE2" alt="Chart.js">
+      <img src="https://img.shields.io/badge/Java-8A4329?style=flat-square&logo=openjdk&logoColor=F3ECE2" alt="Java">
+      <img src="https://img.shields.io/badge/Bash-8A4329?style=flat-square&logo=gnubash&logoColor=F3ECE2" alt="Bash">
+      <img src="https://img.shields.io/badge/GitHub_Actions-8A4329?style=flat-square&logo=githubactions&logoColor=F3ECE2" alt="GitHub Actions">
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>The picture follows your GitHub theme: day in light mode, night in dark mode.</sub></p>
