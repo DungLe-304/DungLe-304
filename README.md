@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg"><img src="assets/tagline-light.svg" alt="All models are wrong. I look for the useful ones." width="80%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg"><img src="assets/tagline-light.svg" alt="Essentially, all models are wrong. I look for the useful ones." width="80%"></picture>
 </p>
 
 <p align="center">
